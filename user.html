@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body class="dashboard-body">
+    <div class="dash-layout">
+        <aside class="dash-aside">
+            <div class="dash-brand">
+                <div class="dash-logo">
+                    <img src="./images/IDESTECH.jpg" alt="ideslogo" width="44" height="44">
+                </div>
+                <div>
+                    <p class="dash-brand-title"> IdesTech </p>
+                    <p class="dash-brand-subtitle"> Admin Dashboard </p>
+                </div>
+            </div>
+            <nav class="dash-nav">
+                <a href="index.html" class="dash-link">Dashboard</a>
+                <a href="user.html" class="dash-link active">User</a>
+                <a href="customer.html" class="dash-link">Customer</a>
+                <a href="setting.html" class="dash-link">Setting</a>
+            </nav>
+        </aside>
+        <div class="dash-main">
+            <header class="dash-header">
+                <div>
+                    <p>Dashboard/Users</p>
+                    <h1>Users</h1>
+                    <p class="dash-subtitle">Create a new user account</p>
+                </div>
+                <div class="dash-header-action">
+                    <a href="index.html" class="dash-primary">Back to Dashboard</a>
+                    <!-- <a href="customer.html" class="dash-secondary">Customer</a> -->
+                </div>
+            </header>
+            <section class="dash-section">
+                <div class="dash-section-head">
+                    <h2>Manage Users</h2>
+                    <p>Manage users record</p>
+                </div>
+                <div class="dash-split">
+                    <form action="post" class="dash-user-form dash-card dash-form">
+                        <h3>Add new user</h3>
+                        <div class="dash-user-form-group">
+                            <label for="fullname">Full Name:</label>
+                            <input type="text" placeholder="enter name" required class="dash-input" id="dash-name">
+                        </div>
+                        <div class="dash-user-form-group">
+                            <label for="address">Address:</label>
+                            <input type="text" placeholder="contact address" class="dash-input" id="dash-address">
+                        </div>
+
+                        <div class="dash-user-form-group">
+                            <label for="role">Role</label>
+                            <select name="role" id="dash-role" class="dash-input">
+                                <option value="admin">Admin</option>
+                                <option value="senior_tech_officer">Senior Tech Officer</option>
+                                <option value="technician">Technician</option>
+                            </select>
+                        </div>
+                        <div class="dash-user-form-group">
+                            <label for="role">Status</label>
+                            <select name="status" id="dash-status" class="dash-input">
+                                <option value="active">Active</option>
+                                <option value="pending">Pending</option>
+                                <option value="suspending">Suspended</option>
+                            </select>
+                        </div>
+                        <div class="dash-user-form-group">
+                            <button class="dash-user-form-button" id="dash-button">Save User</button>
+                        </div>
+                    </form>
+                    <div class="dash-card dash-table-card">
+                        <div class="dash-table-head">
+                            <h3>User List</h3>
+                        </div>
+                        <table class="dash-table">
+                            <thead>
+                                <th>Name</th>
+                                <th>Address</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Eromosele Isreal</td>
+                                    <td>Abraka, Delta State</td>
+                                    <td>Tech Officer</td>
+                                    <td><span class="dash-chip success ">Active</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Eromosele Isreal</td>
+                                    <td>Abraka, Delta State</td>
+                                    <td>Tech Officer</td>
+                                    <td><span class="dash-chip warning ">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Eromosele Isreal</td>
+                                    <td>Abraka, Delta State</td>
+                                    <td>Tech Officer</td>
+                                    <td><span class="dash-chip muted ">Suspended</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+</body>
+
+</html>

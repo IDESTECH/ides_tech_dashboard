@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body class="dashboard-body">
+    <div class="dash-layout">
+        <aside class="dash-aside">
+            <div class="dash-brand">
+                <div class="dash-logo">
+                    <img src="./images/IDESTECH.jpg" alt="ideslogo" width="44" height="44">
+                </div>
+                <div>
+                    <p class="dash-brand-title"> IdesTech </p>
+                    <p class="dash-brand-subtitle"> Admin Dashboard </p>
+                </div>
+            </div>
+            <nav class="dash-nav">
+                <a href="index.html" class="dash-link">Dashboard</a>
+                <a href="user.html" class="dash-link">User</a>
+                <a href="customer.html" class="dash-link active">Customer</a>
+                <a href="setting.html" class="dash-link">Setting</a>
+            </nav>
+        </aside>
+        <div class="dash-main">
+            <header class="dash-header">
+                <div>
+                    <p>Dashboard/Customers</p>
+                    <h1>Customers</h1>
+                    <p class="dash-subtitle">Add New Customer</p>
+                </div>
+                <div class="dash-header-action">
+                    <a href="index.html" class="dash-secondary">Back to Dashboard</a>
+                </div>
+            </header>
+            <section class="dash-section">
+                <div class="dash-section-head">
+                    <h2>Manage Customers</h2>
+                </div>
+                <div class="dash-split">
+                    <form action="post" class="dash-user-form dash-card dash-form">
+                        <h3>Add new Customers</h3>
+                        <div class="dash-user-form-group">
+                            <label for="fullname">Customer's Name:</label>
+                            <input type="text" placeholder="enter name" required class="dash-input" id="dash-name">
+                        </div>
+                        <div class="dash-user-form-group">
+                            <label for="address">Contact:</label>
+                            <input type="text" placeholder="contact address" class="dash-input" id="dash-address">
+                        </div>
+                        <div class="dash-user-form-group">
+                            <label for="address">Email Address:</label>
+                            <input type="email" placeholder="email address" class="dash-input" id="dash-address" required>
+                        </div>
+
+                        <div class="dash-user-form-group">
+                            <label for="business-plan">Business Plan</label>
+                            <select name="role" id="dash-role" class="dash-input">
+                                <option value="cooperate">Cooperate</option>
+                                <option value="savings">Savings</option>
+                                <option value="current">Current</option>
+                            </select>
+                        </div>
+                        <div class="dash-user-form-group">
+                            <button class="dash-user-form-button customer-button" id="dash-button">Add Customer</button>
+                        </div>
+                    </form>
+                    <div class="dash-card dash-table-card">
+                        <div class="dash-table-head">
+                            <h3>Existing Customers</h3>
+                        </div>
+                        <table class="dash-table">
+                            <thead>
+                                <th>Name</th>
+                                <th>Contact</th>
+                                <th>Email</th>
+                                <th>Business Plan</th>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Emese Tega</td>
+                                    <td>Abraka, Delta State</td>
+                                    <td>klintkent@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_cooperate ">Cooperate</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Atori Oghenemine</td>
+                                    <td>Ovu, Delta State</td>
+                                    <td>roycerick@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_savings ">Savings</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Erhigbare Andrew</td>
+                                    <td>Asaba, Delta State</td>
+                                    <td>andrew880@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_current ">Current</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Dennis Jefferey</td>
+                                    <td>Urban Area, Abraka, Delta State</td>
+                                    <td>dennisj@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_cooperate ">Cooperate</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Ozah Francis</td>
+                                    <td>Warri, Delta State</td>
+                                    <td>ozah008@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_savings ">Savings</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Ejobor Ejiro</td>
+                                    <td>Ikorodu, Lagos State</td>
+                                    <td>ejejiro89@gmail.com</td>
+                                    <td><span class="dash-chip muted business_plan business_plan_current">Current</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Eromosele Blessing Andrew</td>
+                                    <td>Awka, Anambra State</td>
+                                    <td>eblessing98@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_current ">Current</span></td>
+                                </tr>
+                                <tr>
+                                    <td>Ukrapor Promise</td>
+                                    <td>Abraka, Delta State</td>
+                                    <td>promiseoghen@gmail.com</td>
+                                    <td><span class="dash-chip business_plan business_plan_savings ">Savings</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+
+</html>
