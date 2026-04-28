@@ -1,18 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
     <link rel="stylesheet" href="./css/style.css">
-    
+
 </head>
+
 <body class="dashboard-body">
     <div class="dash-layout">
         <aside class="dash-aside">
             <div class="dash-brand">
                 <div class="dash-logo">
-                   <img src="./images/IDESTECH.jpg" alt="ideslogo" width="44" height="44">
+                    <img src="./images/IDESTECH.jpg" alt="ideslogo" width="44" height="44">
                 </div>
                 <div>
                     <p class="dash-brand-title"> IdesTech </p>
@@ -29,17 +31,55 @@
         <div class="dash-main">
             <header class="dash-header">
                 <div>
-                    <p>Admin Dashboard</p>
-                    <h1>Dashboard</h1>
-                    <p class="dash-subtitle">Choose a menu to manage user, customer, settings</p>
+                    <p>Dashboard/Setting</p>
+                    <h1>Setting</h1>
+                    <p class="dash-subtitle">Control access, alerts and security preference</p>
                 </div>
                 <div class="dash-header-action">
-                    <a href="user.html" class="dash-primary">User</a>
-                    <a href="customer.html" class="dash-secondary">Customer</a>
+                    <a href="index.html" class="dash-primary">Back to Dashboard</a>
+                    <!-- <a href="customer.html" class="dash-secondary">Customer</a> -->
                 </div>
             </header>
+            <section class="dash-section">
+                <div class="dash-section-head">
+                    <h2>Preferences</h2>
+                </div>
+            </section>
+            <div class="dash-setting-grid">
+                <div class="dash-card dash-setting-page">
+                    <h3>Security</h3>
+                    <label for="security">Require 2FA authentication for all admins</label>
+                    <label class="dash-checkbox-switch">
+                        <input type="checkbox" class="dash-checkbox" checked>
+                        <span class="dash-checkbox-slider"></span>
+                    </label>
+                </div>
+                <div class="dash-card dash-setting-page">
+                    <h3>Email Alert</h3>
+                    <label for="security">Notify when new users are added or removed</label>
+                    <label class="dash-checkbox-switch">
+                        <input type="checkbox" class="dash-checkbox">
+                        <span class="dash-checkbox-slider"></span>
+                    </label>
+
+                </div>
+                <div class="dash-card dash-setting-page">
+                    <h3>Weekly Digest</h3>
+                    <label for="security">Send weekly update to leadership team</label>
+                    <label class="dash-checkbox-switch">
+                        <input type="checkbox" class="dash-checkbox">
+                        <span class="dash-checkbox-slider"></span>
+                    </label>
+                </div>
+
+            </div>
+            <div class="dash-setting-button">
+                <button class="dash-setting-save">Save Changes</button>
+                <button class="dash-setting-reset">Reset</button>
+            </div>
 
         </div>
     </div>
 </body>
+
 </html>
